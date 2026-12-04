@@ -1,26 +1,32 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <title>Prévias de clínicas</title>
-  <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; background: #f8f4ec; color: #26372f; font-family: system-ui, sans-serif; }
-    main { max-width: 55rem; margin: clamp(3rem, 12vw, 10rem) auto; padding: 0 1.5rem; }
-    small { letter-spacing: .13em; text-transform: uppercase; }
-    h1 { font: 400 clamp(3rem, 9vw, 6rem)/1 Georgia, serif; margin: .4em 0; }
-    p { max-width: 35rem; line-height: 1.6; }
-    span { display: inline-block; margin-top: 1rem; border: 1px solid #657c6f; border-radius: 99px; padding: .45rem .9rem; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Casa do Ipê | Clínica fictícia</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f3e9;color:#213b31;font:1rem/1.6 system-ui,sans-serif}
+header,main,footer{width:min(68rem,90%);margin:auto}
+header{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;padding:1.3rem 0;border-bottom:1px solid #a1aa9b}
+a{color:inherit}
+.hero{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:2rem;padding:4rem 0}
+h1,h2{font-family:Georgia,serif;line-height:1.05;font-weight:400;margin:.35em 0}
+h1{font-size:clamp(3rem,8vw,6rem);letter-spacing:-.06em}
+h2{font-size:clamp(2rem,5vw,3rem)}
+.art{min-height:17rem;border-radius:50% 50% 1rem 1rem;background:radial-gradient(circle at 65% 28%,#f1c982 0 12%,transparent 13%),radial-gradient(ellipse at 15% 100%,#536c45 0 43%,transparent 44%),linear-gradient(145deg,#c8d1b1,#849676)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+article{background:#efe4d0;padding:1.3rem;border-radius:.8rem}
+footer{border-top:1px solid #a1aa9b;padding:1.5rem 0;margin-top:3rem}
+@media(max-width:650px){.hero{grid-template-columns:1fr;padding:2rem 0}.art{min-height:12rem}}
+</style>
 </head>
 <body>
-  <main>
-    <small>Demonstração não oficial</small>
-    <h1>Prévias de clínicas</h1>
-    <p>Esta página de teste verifica a publicação de um site estático no Cloudflare Pages.</p>
-    <span>Página fictícia · sem dados de clientes</span>
-  </main>
-</body>
-</html>
+<header><strong>Casa do Ipê</strong><span>Demonstração não oficial</span></header>
+<main>
+<section class="hero"><div><p>Estética e bem-estar · clínica fictícia</p><h1>Um espaço para cuidar de você.</h1><p>Veja como uma clínica pode reunir seus atendimentos e orientar a primeira visita em uma página.</p><a href="#cuidados">Conheça os cuidados</a></div><div class="art" aria-hidden="true"></div></section>
+<section id="cuidados"><h2>Conheça o espaço</h2><div class="cards"><article><h3>Cuidados faciais</h3><p>Exemplo de área para apresentar limpeza e hidratação facial.</p></article><article><h3>Primeira visita</h3><p>Exemplo de área para explicar como agendar e o que esperar da visita.</p></article></div></section>
+</main>
+<footer>Teste de publicação automática · Sem atendimento real.</footer>
+</body></html>
