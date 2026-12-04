@@ -1,26 +1,43 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <title>Prévias de clínicas</title>
-  <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; background: #f8f4ec; color: #26372f; font-family: system-ui, sans-serif; }
-    main { max-width: 55rem; margin: clamp(3rem, 12vw, 10rem) auto; padding: 0 1.5rem; }
-    small { letter-spacing: .13em; text-transform: uppercase; }
-    h1 { font: 400 clamp(3rem, 9vw, 6rem)/1 Georgia, serif; margin: .4em 0; }
-    p { max-width: 35rem; line-height: 1.6; }
-    span { display: inline-block; margin-top: 1rem; border: 1px solid #657c6f; border-radius: 99px; padding: .45rem .9rem; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f7f2e8">
+<title>Casa Alva — Estética em Campinas | Demonstração</title>
+<style>
+:root{--paper:#f7f2e8;--ink:#26352b;--green:#263d32;--muted:#526156;--line:#cbc5b8;--cream:#fff8ed;--tan:#e8d8c5;--serif:Georgia,'Times New Roman',serif}
+*,*::before,*::after{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}a{color:inherit}a:focus-visible,summary:focus-visible{outline:3px solid #ad642b;outline-offset:5px}p{margin:0 0 1rem}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.06;margin:0}h1{font-size:clamp(3.5rem,7.4vw,7.35rem);letter-spacing:-.075em}h2{font-size:clamp(2.6rem,5.4vw,4.75rem);letter-spacing:-.065em}h3{font-size:1.85rem;letter-spacing:-.04em}.wrap{width:min(1130px,calc(100% - 3rem));margin-inline:auto}.eyebrow{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}.notice{padding:.48rem 1rem;background:var(--green);color:var(--cream);text-align:center;font-size:.74rem;letter-spacing:.08em}.nav{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;min-height:5.25rem;border-bottom:1px solid var(--line)}.brand{font:1.8rem/1 var(--serif);letter-spacing:-.06em;text-decoration:none;white-space:nowrap}.navlinks{display:flex;gap:1.5rem}.navlinks a{text-underline-offset:.25em;font-size:.9rem}.pill{display:inline-block;text-align:center;padding:.75rem 1.25rem;border:1px solid var(--green);border-radius:100px;text-decoration:none;font-size:.88rem;font-weight:650}.filled{background:var(--green);color:white}.filled:hover{background:#385344}.hero{display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:clamp(2rem,6vw,6rem);padding:3.5rem 0 4rem}.hero h1 em{display:block;font-weight:400;color:#4c6554}.hero .lede{font-size:1.08rem;color:var(--muted);max-width:31rem;margin:1.5rem 0}.hero-visual{position:relative;min-height:clamp(345px,44vw,515px);border-radius:48% 48% .6rem .6rem;overflow:hidden;isolation:isolate;background:linear-gradient(148deg,#e7bea4 5%,#d6987d 62%,#ad7159 100%)}.hero-visual::before{position:absolute;inset:7% 12% -24%;content:'';border-radius:49% 49% 0 0;background:linear-gradient(143deg,#f6d8ae 0%,#d8a27c 58%,#b5775b 100%);box-shadow:6px 12px 42px #6e3e393b}.hero-visual::after{position:absolute;inset:auto -12% -18%;height:56%;content:'';border-radius:48% 65% 0 0;background:linear-gradient(151deg,#607153,#3e5443 59%,#263e33);transform:rotate(-10deg);box-shadow:0 -12px 28px #5f372737}.orb{position:absolute;top:22%;left:51%;width:31%;aspect-ratio:1;border-radius:50%;background:radial-gradient(at 35% 28%,#ffe9bd,#e7aa79 70%);box-shadow:0 7px 36px #8f4b3055}.art-caption{position:absolute;bottom:1.2rem;left:1.4rem;z-index:1;color:white;font-size:.73rem;letter-spacing:.1em;text-transform:uppercase}.section{padding:4rem 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2rem}.section-head>p{max-width:27rem;color:var(--muted);margin:0}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.services article{min-height:13rem;padding:1.6rem;border:1px solid var(--line);border-radius:.6rem;background:#fffaf2;display:flex;flex-direction:column;justify-content:space-between;gap:1.7rem}.services p{margin:.75rem 0 0;color:var(--muted);font-size:.93rem}.dot{display:block;width:1.75rem;height:1.75rem;border-radius:50%;border:1px solid #7a8b79;background:#e0e6d7}.services article:nth-child(2) .dot{background:#f1d5c5;border-color:#a7765b}.services article:nth-child(3) .dot{background:#f2e2bd;border-color:#ad9161}.visit{background:var(--green);color:var(--cream);margin:0 auto 3rem;padding:clamp(1.6rem,5vw,4rem);border-radius:.7rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}.visit .eyebrow{color:#e8cfb3}.visit .info{font-size:1rem;padding-top:.25rem}.visit dl{margin:0 0 1.25rem}.visit dt{font-weight:700;margin-top:.65rem}.visit dd{margin:.1rem 0 .65rem;color:#f5eddd}.visit summary{cursor:pointer;font-weight:650;text-decoration:underline;text-underline-offset:.2em}.visit details p{margin:.6rem 0 0}.fine{font-size:.84rem;color:var(--muted);padding:0 0 2rem}.tag{display:inline-block;border:1px solid var(--line);border-radius:100px;padding:.18rem .7rem;margin-bottom:.75rem;font-size:.77rem}
+@media(max-width:760px){.wrap{width:calc(100% - 2rem)}.nav{min-height:4.1rem}.navlinks{display:none}.hero,.visit{grid-template-columns:1fr}.hero{padding:2.4rem 0 3rem}.hero-visual{min-height:310px}.section{padding:2.8rem 0}.section-head{display:block}.section-head>p{margin-top:1rem}.services{grid-template-columns:1fr}.services article{min-height:0}}
+</style>
 </head>
 <body>
-  <main>
-    <small>Demonstração não oficial</small>
-    <h1>Prévias de clínicas</h1>
-    <p>Esta página de teste verifica a publicação de um site estático no Cloudflare Pages.</p>
-    <span>Página fictícia · sem dados de clientes</span>
-  </main>
+<div class="notice">Demonstração não oficial · Clínica fictícia</div>
+<header class="wrap nav">
+<a href="#" class="brand">Casa Alva</a>
+<nav class="navlinks" aria-label="Navegação principal"><a href="#cuidados">Cuidados</a><a href="#visita">Localização e horários</a></nav>
+<a href="#agendamento" class="pill">Como agendar</a>
+</header>
+<main class="wrap">
+<section class="hero" aria-labelledby="titulo">
+<div><p class="eyebrow">Estética em Campinas</p><h1 id="titulo">Um cuidado que <em>começa na escuta.</em></h1><p class="lede">Conheça os cuidados faciais e corporais da Casa Alva e encontre as informações que você precisa para planejar sua primeira visita.</p><a class="pill filled" href="#cuidados">Conhecer os cuidados</a></div>
+<div class="hero-visual" aria-hidden="true"><span class="orb"></span><span class="art-caption">Casa Alva · Estética</span></div>
+</section>
+<section class="section" id="cuidados">
+<div class="section-head"><div><p class="eyebrow">Atendimentos de exemplo</p><h2>Como podemos cuidar de você?</h2></div><p>Se estiver em dúvida sobre qual cuidado escolher, comece pela avaliação inicial.</p></div>
+<div class="services">
+<article><span class="dot" aria-hidden="true"></span><div><h3>Cuidados faciais</h3><p>Conheça opções como limpeza e hidratação facial.</p></div></article>
+<article><span class="dot" aria-hidden="true"></span><div><h3>Cuidados corporais</h3><p>Saiba quais atendimentos estão disponíveis e como funciona cada sessão.</p></div></article>
+<article><span class="dot" aria-hidden="true"></span><div><h3>Avaliação inicial</h3><p>Converse com a equipe sobre o que você procura e tire suas dúvidas antes de agendar.</p></div></article>
+</div>
+</section>
+<section class="visit" id="visita" aria-labelledby="visita-titulo">
+<div><p class="eyebrow">Planeje sua visita</p><h2 id="visita-titulo">Localização e horários</h2></div>
+<div class="info"><dl><dt>Localização ilustrativa</dt><dd>Campinas, SP · endereço não informado</dd><dt>Horários ilustrativos</dt><dd>Segunda a sexta, das 9h às 18h<br>Sábado, das 9h às 13h</dd></dl>
+<details id="agendamento"><summary>Como seria o agendamento pelo WhatsApp</summary><p>Na versão final, o botão abre uma conversa com o número confirmado da clínica. Este exemplo não envia mensagens.</p></details></div>
+</section>
+</main>
+<footer class="wrap fine"><span class="tag">Demonstração não oficial</span><br>Casa Alva é uma clínica fictícia. Serviços, horários e localização são ilustrativos.</footer>
 </body>
 </html>
